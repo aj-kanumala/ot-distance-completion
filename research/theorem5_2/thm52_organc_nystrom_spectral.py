@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.dirname(HERE))  # ot-ccs-utils/research
 from nystrom import nystrom_completion
 
 D_PATH = os.environ.get('ORGANC_D_PATH',
-                        os.path.join(HERE, '..', '..', '..', 'Wass_distance_medmnist_organc_2000points.npy'))
+                        os.path.join(HERE, '..', '..', 'data', 'Wass_distance_medmnist_organc_2000points.npy'))
 DS     = [2, 5, 10, 20, 50]
 DELTAS = [0.05, 0.10, 0.20, 0.30, 0.50, 0.70, 0.90]
 TRIALS = 10

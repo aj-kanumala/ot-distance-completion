@@ -33,8 +33,8 @@ import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(HERE, 'outputs'); os.makedirs(OUT_DIR, exist_ok=True)
 sys.path.insert(0, os.path.dirname(HERE))  # ot-ccs-utils/research
-# Pre-computed 2000x2000 OrganCMNIST W2^2 matrix (not in the repo); override with ORGANC_D_PATH
-D_PATH = os.environ.get('ORGANC_D_PATH', os.path.join(HERE, '..', '..', '..', 'Wass_distance_medmnist_organc_2000points.npy'))
+# Pre-computed 2000x2000 OrganCMNIST W2^2 matrix in ot-ccs-utils/data/; override with ORGANC_D_PATH
+D_PATH = os.environ.get('ORGANC_D_PATH', os.path.join(HERE, '..', '..', 'data', 'Wass_distance_medmnist_organc_2000points.npy'))
 from nystrom import nystrom_completion_rank
 
 # ─────────────────────────────────────────────────────────────────────────────

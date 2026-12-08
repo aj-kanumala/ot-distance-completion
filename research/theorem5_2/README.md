@@ -21,9 +21,9 @@ python research/theorem5_2/thm52_make_figs.py
 python research/theorem5_2/thm52_organc_nystrom_spectral.py   # ~25 s
 ```
 
-The OrganCMNIST matrix `Wass_distance_medmnist_organc_2000points.npy` is not in the repo
-(32 MB). By default the OrganC scripts look for it three levels above this folder
-(`CapstoneProject/`); set `ORGANC_D_PATH` to point elsewhere.
+The OrganC scripts read the pre-computed matrix from
+`data/Wass_distance_medmnist_organc_2000points.npy` at the repo root (see `data/README.md`);
+set `ORGANC_D_PATH` to use a different copy.
 
 ## Results of `thm52_organc_nystrom_spectral.py` (seed 2026)
 
